@@ -1,0 +1,19 @@
+supject : Backend Developer (ASP.NET Core) | Kerolos Fady
+
+
+I hope you are doing well.
+
+My name is Kerolos Fady, a Backend Engineer and Computer Science graduate from Ain Shams University.
+I have hands-on experience building RESTful APIs using ASP.NET Core, Entity Framework Core, SQL Server, Clean Architecture, Docker, and Kafka. I have developed and deployed multiple backend projects, including task management, blogging, and content management systems.
+I am interested in backend development opportunities within your organization and would appreciate the opportunity to discuss how I can contribute to your team.
+
+Please find my CV attached.
+
+Thank you for your time and consideration.
+
+Best regards,
+Kerolos Fady
+
+Phone: +20 1227447196
+LinkedIn:https://www.linkedin.com/in/kerolos-fady-software-engineer
+GitHub:https://github.com/KerolosCS
